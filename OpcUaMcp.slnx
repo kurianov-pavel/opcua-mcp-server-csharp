@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OpcUaMcp/OpcUaMcp.csproj" />
+    <Project Path="src/Probe/Probe.csproj" />
+  </Folder>
+</Solution>
